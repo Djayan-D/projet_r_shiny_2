@@ -1,0 +1,193 @@
+/* ==============================================================================
+   styles.css — Naolib Live | TAN Nantes
+   ============================================================================== */
+
+/* ---- Base ---- */
+body {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 14px;
+  background-color: #f4f6f9;
+  color: #2c3e50;
+}
+
+/* ---- Header ---- */
+.app-header {
+  background: #1a3a5c;
+  color: #fff;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+.app-header h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+.app-header .subtitle {
+  font-size: 11px;
+  opacity: 0.70;
+  margin-top: 2px;
+}
+
+/* ---- Navbar ---- */
+.navbar {
+  background-color: #005A96 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  margin-bottom: 0 !important;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+.navbar-default .navbar-brand { display: none; }
+.navbar-default .navbar-nav > li > a {
+  color: #cce4f7 !important;
+  font-size: 13px;
+  font-weight: 500;
+}
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .open  > a {
+  background-color: #1a3a5c !important;
+  color: #ffffff !important;
+}
+
+/* ---- Panneaux latéraux ---- */
+.side-panel {
+  background: #fff;
+  border: 1px solid #dce4ee;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+.side-panel h4 {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #005A96;
+  border-bottom: 2px solid #005A96;
+  padding-bottom: 6px;
+  margin: 0 0 14px 0;
+}
+
+/* ---- Boutons ---- */
+.btn-primary {
+  background-color: #005A96 !important;
+  border-color: #004070 !important;
+  font-weight: 600;
+}
+.btn-primary:hover { background-color: #004070 !important; }
+.btn-success {
+  font-weight: 600;
+}
+
+/* ---- Commentaires réactifs ---- */
+.com-box {
+  border-radius: 0 6px 6px 0;
+  padding: 10px 14px;
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.com-info  { background:#eef5fd; border-left: 4px solid #005A96; color:#1a3a5c; }
+.com-ok    { background:#eafaf1; border-left: 4px solid #27ae60; color:#1a5e35; }
+.com-warn  { background:#fef9ec; border-left: 4px solid #e67e22; color:#7d4c00; }
+.com-empty { background:#f9f9f9; border-left: 4px solid #bdc3c7; color:#7f8c8d; }
+
+/* ---- KPI ---- */
+.kpi-row {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 8px;
+  flex-wrap: wrap;
+}
+.kpi-card {
+  flex: 1;
+  min-width: 100px;
+  background: #fff;
+  border: 1px solid #dce4ee;
+  border-radius: 8px;
+  padding: 10px 14px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.kpi-val {
+  font-size: 24px;
+  font-weight: 700;
+  color: #005A96;
+  line-height: 1.1;
+}
+.kpi-lbl {
+  font-size: 10px;
+  color: #95a5a6;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 2px;
+}
+
+/* ---- Badge ligne ---- */
+.badge-ligne {
+  display: inline-block;
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  background: #1a3a5c;
+  margin: 1px;
+}
+
+/* ---- Carte ---- */
+#carte_arrets {
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  margin-top: 14px;
+}
+
+/* ---- Tableau DT ---- */
+.dataTables_wrapper {
+  background: #fff;
+  border-radius: 8px;
+  padding: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+table.dataTable thead th {
+  background-color: #1a3a5c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  border: none !important;
+}
+table.dataTable tbody tr:hover { background-color: #eef5fd !important; }
+
+/* ---- Footer ---- */
+.app-footer {
+  text-align: center;
+  font-size: 11px;
+  color: #95a5a6;
+  padding: 14px 0 8px;
+  border-top: 1px solid #dce4ee;
+  margin-top: 24px;
+}
+.app-footer a { color: #005A96; text-decoration: none; }
+.app-footer a:hover { text-decoration: underline; }
+
+/* ---- Popup Leaflet ---- */
+.leaflet-popup-content { min-width: 200px !important; font-size: 13px; }
+.popup-header { color: #1a3a5c; font-weight: 700; font-size: 14px; }
+.popup-code   { color: #95a5a6; font-size: 11px; }
+.popup-table  { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 12px; }
+.popup-table thead tr { background: #1a3a5c; color: #fff; }
+.popup-table th, .popup-table td { padding: 4px 8px; }
+.popup-table tbody tr:nth-child(even) { background: #eef5fd; }
+.popup-tr-badge { font-weight: 700; color: #27ae60; }
+.popup-est-badge { color: #e67e22; }
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  .kpi-row { flex-direction: column; }
+  .app-header h1 { font-size: 15px; }
+}

@@ -1,0 +1,109 @@
+route_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+NAOLIBORG:Line:1,1,François Mitterrand / Jamet - Beaujoire / Babinière,0,#00A754,#FFFFFF
+NAOLIBORG:Line:2,2,Orvault Grand Val - Gare de Pont Rousseau,0,#E30613,#FFFFFF
+NAOLIBORG:Line:3,3,Marcel Paul - Neustrie,0,#2581C4,#FFFFFF
+NAOLIBORG:Line:3B,3B,Marcel Paul - Neustrie,3,#2581C4,#FFFFFF
+NAOLIBORG:Line:4,4,Foch - Cathédrale - Porte de Vertou,3,#FFCD1C,#000000
+NAOLIBORG:Line:5,5,Hangar à Bananes - Gare Sud,3,#0BBBEF,#FFFFFF
+NAOLIBORG:Line:C1,C1,Haluchère - Batignolles - Gare de Chantenay,3,#0BBBEF,#FFFFFF
+NAOLIBORG:Line:C2,C2,Le Cardo - Gare Sud,3,#EE7402,#FFFFFF
+NAOLIBORG:Line:C3,C3,Armor - Bd de Doulon,3,#F7A600,#000000
+NAOLIBORG:Line:C4,C4,Les Sorinières - Greneraie,3,#76B82A,#FFFFFF
+NAOLIBORG:Line:C6,C6,Chantrerie - Grandes Ecoles - Hermeland,3,#A877B2,#FFFFFF
+NAOLIBORG:Line:C7,C7,Trianon / Clairais - Souillarderie,3,#C8D300,#000000
+NAOLIBORG:Line:C8,C8,Marcel Paul - Saupin,3,#C8D300,#000000
+NAOLIBORG:Line:C9,C9,Basse-Goulaine / Chalonges - Pirmil,3,#F5B5D3,#000000
+NAOLIBORG:Line:C20,C20,Ecole Centrale - Audencia - Gare Maritime,3,#FFED00,#000000
+NAOLIBORG:Line:10,10,Gare de Chantenay - Bd de Doulon,3,#FFED00,#000000
+NAOLIBORG:Line:11,11,Tertre - Perray,3,#E8B975,#000000
+NAOLIBORG:Line:12,12,Jules Verne - Beauséjour,3,#A1DAF8,#000000
+NAOLIBORG:Line:23,23,Haluchère - Batignolles - Mendès France - Bellevue,3,#0BBBEF,#FFFFFF
+NAOLIBORG:Line:26,26,Jonelière - Hôtel de Région,3,#009640,#FFFFFF
+NAOLIBORG:Line:27,27,La Herdrie - Pirmil,3,#A1DAF8,#000000
+NAOLIBORG:Line:28,28,Vertou - Pirmil,3,#A1DAF8,#000000
+NAOLIBORG:Line:30,30,Joliverie / Iles de Loire - Trentemoult,3,#FFED00,#000000
+NAOLIBORG:Line:33,33,Robinière / L'Aufrère - Espace Diderot,3,#F5B5D3,#000000
+NAOLIBORG:Line:36,36,Greneraie - Croix Jeannette,3,#65C2C4,#FFFFFF
+NAOLIBORG:Line:38,38,Greneraie - Aéroport,3,#009640,#FFFFFF
+NAOLIBORG:Line:40,40,Mendès France - Bellevue - Neustrie,3,#FFED00,#000000
+NAOLIBORG:Line:42,42,Vertou - Pirmil,3,#C8D300,#000000
+NAOLIBORG:Line:47,47,Pégers / Grande Noëlle - Vertou,3,#BCA3CE,#FFFFFF
+NAOLIBORG:Line:50,50,Basse-Indre - Porte de La Chapelle,3,#FFED00,#000000
+NAOLIBORG:Line:59,59,Mendès France - Bellevue - Bout des Landes,3,#F5B5D3,#000000
+NAOLIBORG:Line:60,60,Quintaine - Vertou,3,#FFED00,#000000
+NAOLIBORG:Line:66,66,Babinière - Ecole Centrale - Audencia,3,#2581C4,#FFFFFF
+NAOLIBORG:Line:67,67,Le Cellier - Centre de Thouaré,3,#2581C4,#FFFFFF
+NAOLIBORG:Line:69,69,Sautron - Orvault Morlière,3,#D39E46,#FFFFFF
+NAOLIBORG:Line:71,71,Bac de Couëron - François Mitterrand,3,#C8D300,#000000
+NAOLIBORG:Line:75,75,Charbonneau - Facultés,3,#E8B975,#000000
+NAOLIBORG:Line:77,77,Sables d'Or - Haluchère - Batignolles,3,#A1DAF8,#000000
+NAOLIBORG:Line:78,78,Bac du Pellerin - Neustrie,3,#F7A600,#000000
+NAOLIBORG:Line:79,79,Orvault - Beauséjour,3,#F5B5D3,#000000
+NAOLIBORG:Line:80,80,Chassay / Bellevue - Fac de Droit,3,#FFED00,#000000
+NAOLIBORG:Line:81,81,Mendès France - Bellevue - Gare Maritime,3,#65C2C4,#FFFFFF
+NAOLIBORG:Line:85,85,Souchais - Haluchère - Batignolles,3,#F5B5D3,#000000
+NAOLIBORG:Line:86,86,La Chapelle Aulnay - Bout des Pavés,3,#0BBBEF,#FFFFFF
+NAOLIBORG:Line:87,87,Le Halleray - Toutes Aides,3,#F7A600,#000000
+NAOLIBORG:Line:88,88,Château d'Aux - Neustrie,3,#A877B2,#FFFFFF
+NAOLIBORG:Line:89,89,Le Cardo - Beauséjour,3,#76B82A,#FFFFFF
+NAOLIBORG:Line:91,91,Couëron Bougon - Mendès France - Bellevue,3,#009640,#FFFFFF
+NAOLIBORG:Line:93,93,Hôpital Laënnec - Hauts de Couëron,3,#65C2C4,#FFFFFF
+NAOLIBORG:Line:95,95,Bois St-Lys - Haluchère - Batignolles,3,#C8D300,#000000
+NAOLIBORG:Line:96,96,Coutancière - Bout des Pavés,3,#F7A600,#000000
+NAOLIBORG:Line:97,97,Vertou - Trentemoult,3,#BCA3CE,#FFFFFF
+NAOLIBORG:Line:98,98,St-Léger-les-Vignes / Brains - Neustrie,3,#F7A600,#000000
+NAOLIBORG:Line:E1,E1,Couëron Océan - Gare Maritime,3,#E30613,#FFFFFF
+NAOLIBORG:Line:E4,E4,Porte de Vertou - Vertou,3,#E30613,#FFFFFF
+NAOLIBORG:Line:E5,E5,Carquefou - Fac de Droit,3,#E30613,#FFFFFF
+NAOLIBORG:Line:E8,E8,La Cochère - Greneraie,3,#E30613,#FFFFFF
+NAOLIBORG:Line:NA,NA,Aéroport - Hôtel Dieu,3,#A1DAF8,#000000
+NAOLIBORG:Line:TE1,TE1,Greneraie - Allende,3,#502391,#FFFFFF
+NAOLIBORG:Line:TE2,TE2,Bac d'Indret - Château d'Aux,3,#2581C4,#FFFFFF
+NAOLIBORG:Line:N1,N1,Trentemoult Sablières - Gare Maritime,4,#2AAAB6,#FFFFFF
+NAOLIBORG:Line:N2,N2,Trentemoult Sablières - Hangar à Bananes,4,#2AAAB6,#FFFFFF
+NAOLIBORG:Line:N3,N3,Port Boyer Navibus - Petit Port-Facultés,4,#2AAAB6,#FFFFFF
+NAOLIBORG:Line:NGG,NGG,Gachet - Grimaudière,4,#2581C4,#FFFFFF
+NAOLIBORG:Line:NC,NC,Chantrerie Grandes Ecoles - Ligne de nuit Chantrerie,3,#FFFFFF,#232C77
+NAOLIBORG:Line:NN,NN,Porte de la Chapelle - Hangar à Bananes,3,#F91AFF,#FFFFFF
+NAOLIBORG:Line:NO,NO,Beauséjour - Hangar à Bananes,3,#FFFA3E,#232C77
+NAOLIBORG:Line:NS,NS,Bourdonnières - Hangar à Bananes,3,#00FFC2,#232C77
+NAOLIBORG:Line:LCE,LCE,Cotalard - Léo Lagrange,3,#00A754,#FFFFFF
+NAOLIBORG:Line:LCN,LCN,Léo Lagrange - Pont Pilet,3,#E30613,#FFFFFF
+NAOLIBORG:Line:LCO,LCO,René Cassin - Léo Lagrange,3,#2581C4,#FFFFFF
+NAOLIBORG:Line:101,101,Mairie de Couëron - Sinière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:102,102,Chalonges - René Bernier,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:104,104,Les Sorinières - Petite Lande,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:105,105,Collège Sainte Anne - Centre de Thouaré,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:107,107,Bournière - Reinetière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:108,108,Saint-Hermeland - Saint-Léger-les-Vignes,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:109,109,Ferrière - Couchant,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:111,111,ADAPEI à Tillay - Lycée Appert,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:112,112,St Blaise - Savarières,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:115,115,Lycée Carquefou - Beaujoire,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:117,117,Le Halleray - Reinetière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:118,118,Pirmil - St-Léger-les-Vignes,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:119,119,Mairie d'Orvault - Angevinière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:122,122,Savarières - St Blaise,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:127,127,Colinière - Monteverdi,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:128,128,Pé de Buzay - Lycée d'Orbigny,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:129,129,Les Anges - Angevinière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:131,131,Bac de Couëron - Mendès France Bellevue,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:135,135,Petits Champs Blancs - Collège Sainte-Anne,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:137,137,Chinon / Monteverdi - Toutes Aides,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:138,138,Le Pellerin - Lycée de Bouaye,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:139,139,Sautron - Angevinière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:141,141,Sainte Philomène - La Ferme,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:142,142,CAT Vertonne - Porte de Vertou,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:147,147,Bournière - Toutes Aides,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:149,149,Cheverny - Sautron,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:152,152,La Herdrie - Pirmil,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:157,157,Toutes Aides - Le Halleray,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:158,158,St Jean de Boisseau - Lycée de Bouaye,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:159,159,Sautron - Angevinière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:162,162,La Herdrie - Pirmil,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:168,168,St Jean de Boiseau - Lycée d'Orbigny,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:169,169,Sautron - Thébaudières,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:172,172,René Bernier - Pirmil,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:179,179,Les Anges - Orvault-Morlière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:189,189,Pont Marchand - Angevinière,3,#A9162E,#FFFFFF
+NAOLIBORG:Line:192,192,Jean Monnet - Porte de Vertou,3,#A9162E,#FFFFFF
